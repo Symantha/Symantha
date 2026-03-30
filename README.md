@@ -1,4 +1,5 @@
-## Hi there 👋
+## A little about me:
+Symantha Meyers (aka Lani Symantha Meyers)  |   Astoria, NY 11105  |  www.linkedin.com/in/symantha-the-cyber-ninja 
 
 <!--
 **Symantha/Symantha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +15,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Systems administrator with 20+ years of experience, now focused on penetration testing and red team operations. I hold GCIH, GSEC, and Security+ certifications and have completed hands-on labs in offensive security, network exploitation, and defensive monitoring. My GitHub contains projects from my cybersecurity training, including ELK Stack deployment and Red Team vs. Blue Team exercises. I am passionate about identifying vulnerabilities and helping organizations strengthen their security posture.
